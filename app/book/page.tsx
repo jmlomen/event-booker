@@ -5,22 +5,22 @@ import { Text, Grid, Box, Section } from "@radix-ui/themes";
 
 export default function Bookings() {
     return (
-        <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-            <div class="mx-auto max-w-lg text-center">
-                <h2 class="text-3xl/tight font-bold text-gray-900 sm:text-4xl dark:text-white">
+        <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+            <div className="mx-auto max-w-lg text-center">
+                <h2 className="text-3xl/tight font-bold text-gray-900 sm:text-4xl dark:text-white">
                     Features for growth
                 </h2>
 
-                <p class="mt-4 text-lg text-pretty text-gray-700 dark:text-gray-200">
+                <p className="mt-4 text-lg text-pretty text-gray-700 dark:text-gray-200">
                     Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veritatis tenetur, nemo quam
                     voluptas sunt impedit dolorem asperiores aliquid doloribus fugit.
                 </p>
             </div>
 
-            <div class="mt-8 grid grid-cols-1 gap-8 md:grid-cols-3">
-                <div class="rounded-lg border border-gray-200 p-6 dark:border-gray-700">
+            <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-3">
+                <div className="rounded-lg border border-gray-200 p-6 dark:border-gray-700">
                     <div
-                        class="inline-flex rounded-lg bg-gray-100 p-3 text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+                        className="inline-flex rounded-lg bg-gray-100 p-3 text-gray-700 dark:bg-gray-800 dark:text-gray-200"
                     >
                         <svg
                             aria-hidden="true"
@@ -29,7 +29,7 @@ export default function Bookings() {
                             viewBox="0 0 24 24"
                             stroke-width="1.5"
                             stroke="currentColor"
-                            class="size-6"
+                            className="size-6"
                         >
                             <path
                                 stroke-linecap="round"
@@ -39,16 +39,16 @@ export default function Bookings() {
                         </svg>
                     </div>
 
-                    <h3 class="mt-4 text-lg font-semibold text-gray-900 dark:text-white">High performance</h3>
+                    <h3 className="mt-4 text-lg font-semibold text-gray-900 dark:text-white">High performance</h3>
 
-                    <p class="mt-2 text-pretty text-gray-700 dark:text-gray-200">
+                    <p className="mt-2 text-pretty text-gray-700 dark:text-gray-200">
                         Lightning-quick load times optimized for every device
                     </p>
                 </div>
 
-                <div class="rounded-lg border border-gray-200 p-6 dark:border-gray-700">
+                <div className="rounded-lg border border-gray-200 p-6 dark:border-gray-700">
                     <div
-                        class="inline-flex rounded-lg bg-gray-100 p-3 text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+                        className="inline-flex rounded-lg bg-gray-100 p-3 text-gray-700 dark:bg-gray-800 dark:text-gray-200"
                     >
                         <svg
                             aria-hidden="true"
@@ -57,7 +57,7 @@ export default function Bookings() {
                             viewBox="0 0 24 24"
                             stroke-width="1.5"
                             stroke="currentColor"
-                            class="size-6"
+                            className="size-6"
                         >
                             <path
                                 stroke-linecap="round"
@@ -67,18 +67,18 @@ export default function Bookings() {
                         </svg>
                     </div>
 
-                    <h3 class="mt-4 text-lg font-semibold text-gray-900 dark:text-white">
+                    <h3 className="mt-4 text-lg font-semibold text-gray-900 dark:text-white">
                         Enterprise security
                     </h3>
 
-                    <p class="mt-2 text-pretty text-gray-700 dark:text-gray-200">
+                    <p className="mt-2 text-pretty text-gray-700 dark:text-gray-200">
                         Enterprise-grade security built into every layer
                     </p>
                 </div>
 
-                <div class="rounded-lg border border-gray-200 p-6 dark:border-gray-700">
+                <div className="rounded-lg border border-gray-200 p-6 dark:border-gray-700">
                     <div
-                        class="inline-flex rounded-lg bg-gray-100 p-3 text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+                        className="inline-flex rounded-lg bg-gray-100 p-3 text-gray-700 dark:bg-gray-800 dark:text-gray-200"
                     >
                         <svg
                             aria-hidden="true"
@@ -87,7 +87,7 @@ export default function Bookings() {
                             viewBox="0 0 24 24"
                             stroke-width="1.5"
                             stroke="currentColor"
-                            class="size-6"
+                            className="size-6"
                         >
                             <path
                                 stroke-linecap="round"
@@ -97,11 +97,11 @@ export default function Bookings() {
                         </svg>
                     </div>
 
-                    <h3 class="mt-4 text-lg font-semibold text-gray-900 dark:text-white">
+                    <h3 className="mt-4 text-lg font-semibold text-gray-900 dark:text-white">
                         Highly configurable
                     </h3>
 
-                    <p class="mt-2 text-pretty text-gray-700 dark:text-gray-200">
+                    <p className="mt-2 text-pretty text-gray-700 dark:text-gray-200">
                         Adapt every aspect to match your brand and needs
                     </p>
                 </div>
